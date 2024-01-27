@@ -1,6 +1,5 @@
-# Meeting Minutes
-<!Newer meetings to be put on top>
 
+<!Newer meetings to be put on top>
 ---
 ## Meeting 01-24-2024
 
