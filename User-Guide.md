@@ -1,1 +1,1 @@
-<! This is a page dedicated to user guides>
+<!This is a page dedicated to user guides>
