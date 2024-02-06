@@ -1,4 +1,30 @@
 <!Newer meetings to be put on top>
+---
+## Meeting 02-02-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The team successfully worked on setting up pre-commit on Ben's computer. They discussed issues pertaining to Sprint 1 and explored Jest and the React Testing Library for the web repository.
+
+**Action Items**
+- Implement testing on the server, extension, and mobile platforms. Each team member to contribute towards integrating and setting up the necessary testing frameworks for each platform.
+
+---
+## Meeting 01-31-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+
+**Agenda**
+Joslin caught Ben up on the current repository configuration, including pre-commit, issues, and GitHub projects. They attempted to set up pre-commit on Ben's computer but were unsuccessful.
+
+**Action Items**
+- need to schedule another session to troubleshoot and complete the pre-commit setup.
 
 ---
 ## Meeting 01-29-2024
