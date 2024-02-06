@@ -8,7 +8,7 @@
 - Adnane Ezouhri
 
 **Agenda**
-The team successfully worked on setting up pre-commit on Ben's computer. They discussed issues pertaining to Sprint 1 and explored Jest and the React Testing Library for the web repository.
+The team worked on setting up pre-commit on Ben's computer. Discussed issues pertaining to Sprint 1 and explored Jest and the React Testing Library for the web repository.
 
 **Action Items**
 - Implement testing on the server, extension, and mobile platforms. Each team member to contribute towards integrating and setting up the necessary testing frameworks for each platform.
