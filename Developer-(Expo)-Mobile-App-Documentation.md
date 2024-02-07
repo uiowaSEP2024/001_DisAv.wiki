@@ -1,5 +1,3 @@
-# Developer (Expo) Mobile App Documentation
-
 ## Introduction
 This guide is intended for developers looking to set up and run the mobile application using Expo.
 
