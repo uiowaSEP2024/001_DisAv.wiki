@@ -1,5 +1,26 @@
 <!Newer meetings to be put on top>
 ---
+## Meeting 02-05-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The primary focus of this meeting was on the importance of documenting our backend APIs to facilitate ease of use for the development team. The meeting encompassed a demonstration by Joslin on utilizing Axios for API calls, and a collaborative discussion on the necessity of creating new issues to address future tasks and improvements.
+
+**Highlights**
+- Emphasized the significance of thorough API documentation to enhance developer experience and efficiency.
+- Joslin provided a hands-on demonstration to Adnane on how to use Axios for making HTTP requests to our backend services, highlighting best practices and common patterns.
+- The team agreed on the importance of creating detailed GitHub issues for tracking and managing upcoming tasks, particularly those related to improving API documentation and integration.
+
+**Action Items**
+- **All Members**: Contribute to the API documentation process by identifying and documenting at least one backend service they frequently use.
+- **Joslin Some**: Prepare a more detailed Axios usage guide, including common pitfalls and how to handle API responses effectively.
+- **Team**: Regularly review and create GitHub issues for upcoming enhancements, with a focus on backend documentation and developer tools.
+
+---
 ## Meeting 02-02-2024
 
 **Attendees**
