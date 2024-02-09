@@ -1,5 +1,6 @@
 # Sprint Retrospective - Sprint 1
 
+View our code for sprint 1 [here](https://github.com/uiowaSEP2024/001_DisAv/tree/sprint1)
 ## Summary
 In this sprint, our team focused on learning and implementing testing for React, Node, and mobile development. We spent significant time learning Jest and React Testing Library, which proved to be challenging, particularly on the mobile side with Expo. Ben dedicated the most time during the sprint to learning mobile testing.
 
