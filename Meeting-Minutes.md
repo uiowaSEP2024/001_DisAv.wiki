@@ -1,4 +1,30 @@
 <!Newer meetings to be put on top>
+----
+## Meeting 02-07-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The team convened to discuss enhancements to our project Wiki, with a special focus on the mobile app documentation. Assignments were clarified, and strategies for future sprints were revisited. The meeting also served as a checkpoint to evaluate our current progress in the ongoing sprint.
+
+**Highlights**
+- Acknowledged the necessity for expanding and improving our Wiki, specifically to include comprehensive documentation for the mobile app.
+- Ben was assigned the task of enriching the Wiki with mobile app documentation, emphasizing the need for clarity and accessibility to support both current and future development efforts.
+- Adnane re-briefed Ben on the procedural strategy for creating new issues aimed at future sprints, ensuring a systematic approach to task management and sprint planning.
+- The team discussed the status of the current sprint, noting that most tasks are nearing completion with satisfactory progress towards the sprint goals.
+
+**Action Items**
+- **Ben DeSollar**: To take charge of integrating detailed documentation for the mobile app into the Wiki. Deadline: February 14, 2024.
+- **Adnane Ezouhri**: To oversee the creation of new issues for future sprints, ensuring each issue is well-documented and aligned with our project objectives. Ongoing.
+- **All Members**: Review current sprint tasks to identify any potential roadblocks or pending items that need to be addressed before the sprint closure.
+
+**Notes**
+- The team expressed confidence in the current sprint's progress, with an optimistic outlook towards the upcoming sprint planning session.
+- Emphasized the importance of documentation as a valuable resource for new team members and as a reference for existing team members.
+
 ---
 ## Meeting 02-05-2024
 
