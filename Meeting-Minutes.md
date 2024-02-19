@@ -1,4 +1,88 @@
 <!Newer meetings to be put on top>
+## Meeting 02-14-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+
+In today's session, we engaged in a comprehensive discussion about the current challenges our team is encountering and strategized on overcoming them. We also planned for pair programming sessions between Joslin and other team members to compensate for the potential lack of detailed documentation on back end features.
+
+**Highlights**
+- Addressed various issues facing the team and brainstormed solutions.
+- Decided on implementing pair programming sessions for better knowledge transfer.
+- Joslin has been focusing on enhancing back end API calls for updating user information.
+- Ben has progressed with the development of the mobile app, introducing additional screens.
+
+**Action Items**
+- **Joslin Some**: To schedule pair programming sessions and share updates on back end development.
+- **Ben DeSollar**: Continue developing and refining the mobile app's new screens.
+- **Adnane Ezouhri**: Facilitate coordination between team members to ensure smooth implementation of solutions.
+
+**Notes**
+- The importance of tackling challenges proactively was emphasized, with a focus on leveraging team strengths.
+- The team agreed on the need for regular updates and check-ins to monitor the progress of the proposed solutions.
+
+
+---
+## Meeting 02-13-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+
+Today's meeting focused on the creation and prioritization of new issues for the ongoing Sprint. We discussed the significance of each issue and how it aligns with our project goals, ensuring that our development efforts are strategically focused.
+
+**Highlights**
+- Created and reviewed new issues for the Sprint.
+- Prioritized issues critical for the current development phase.
+- Aligned development efforts with project goals.
+
+**Action Items**
+- **Joslin Some**: Finalize the list of prioritized issues.
+- **Ben DeSollar**: Prepare the development environment for new tasks.
+- **Adnane Ezouhri**: Coordinate with the team to ensure smooth workflow.
+
+**Notes**
+- Emphasized the importance of clear communication and documentation for each issue.
+- Agreed to reassess progress in the next meeting to adjust priorities if necessary.
+
+
+---
+## Meeting 12-02-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+- Overview of Sprint 1 completion.
+- Discussion on making new issues with Joslin.
+- Planning for Sprint 2.
+- Project management focus with Joslin and Ben.
+
+**Highlights**
+- Successfully completed Sprint 1, achieving all set milestones.
+- Identified and outlined new issues to be addressed, working closely with Joslin.
+- Engaged in a productive discussion with the team on plans and strategies for Sprint 2.
+- Emphasized the importance of project management in the current phase, delaying coding activities.
+
+**Action Items**
+- **Joslin Some**: To prioritize and assign new issues created during Sprint 1 overview.
+- **Ben DeSollar**: To assist in the project management tasks and ensure resources are allocated for Sprint 2.
+- **Adnane Ezouhri**: To coordinate the planning phase of Sprint 2, outlining key objectives and deadlines.
+
+**Notes**
+- The team acknowledged the need for a focused approach on project management to set a strong foundation for the coding phase.
+- Discussed potential challenges in Sprint 2 and preemptive strategies to address them.
+- Agreed on regular check-ins to monitor progress and adjust plans as necessary.
+
 ----
 ## Meeting 02-07-2024
 
@@ -8,6 +92,7 @@
 - Adnane Ezouhri
 
 **Agenda**
+
 The team convened to discuss enhancements to our project Wiki, with a special focus on the mobile app documentation. Assignments were clarified, and strategies for future sprints were revisited. The meeting also served as a checkpoint to evaluate our current progress in the ongoing sprint.
 
 **Highlights**
@@ -34,6 +119,7 @@ The team convened to discuss enhancements to our project Wiki, with a special fo
 - Adnane Ezouhri
 
 **Agenda**
+
 The primary focus of this meeting was on the importance of documenting our backend APIs to facilitate ease of use for the development team. The meeting encompassed a demonstration by Joslin on utilizing Axios for API calls, and a collaborative discussion on the necessity of creating new issues to address future tasks and improvements.
 
 **Highlights**
@@ -68,6 +154,7 @@ The team worked on setting up pre-commit on Ben's computer. Discussed issues per
 - Ben DeSollar
 
 **Agenda**
+
 Joslin caught Ben up on the current repository configuration, including pre-commit, issues, and GitHub projects. They attempted to set up pre-commit on Ben's computer but were unsuccessful.
 
 **Action Items**
@@ -81,6 +168,7 @@ Joslin caught Ben up on the current repository configuration, including pre-comm
 - Joslin Some
 
 **Agenda**
+
 Decided to put on hold development until pre-development rules and team policy is set up.
 
 **Action Items**
@@ -98,6 +186,7 @@ Decided to put on hold development until pre-development rules and team policy i
 - Ben DeSollar
 
 **Agenda**
+
 Initial meeting talking about project specifics. 
 
 **Action Items**
