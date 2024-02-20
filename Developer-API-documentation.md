@@ -46,3 +46,11 @@ this function returns a user object from the database in the following format
 ```
 r.data.user and r.data.token need to be accessed to get the respective values in the then() statement
 
+## Update user preferences api
+Below is an example function that can be integrated into your React components or services to update a user:
+```javascript
+   const response = await axios.post("http://localhost:3002/user/update-preferred-tasks", {
+      username: username,
+      preferredTasks: preferredTasks
+    }).then(r=> {//add code that happens after update (r.data will get response)}).catch(err=>{console.log(err)})
+```
