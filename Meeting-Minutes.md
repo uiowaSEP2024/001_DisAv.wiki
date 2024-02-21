@@ -22,6 +22,29 @@ The focus of this meeting was to ensure that all team members were progressing w
 **Notes**
 - Emphasized the importance of thorough testing within the development lifecycle, especially for new features like the preference page.
 - Acknowledged the value of knowledge sharing sessions like the one conducted by Ben, encouraging more such sessions in the future to foster team growth and efficiency.
+___
+## Meeting 02-16-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+This brief meeting was convened to update Adnane on the current sprint's progress following his return from a trip. Additionally, Joslin shared his commencement of work on the mobile application's initial login view.
+
+**Highlights**
+- Ben provided a comprehensive update to Adnane on the sprint's status, covering completed tasks and those still in progress.
+- Joslin has initiated the coding phase for the mobile app's initial login view, focusing on user interface design and functionality.
+
+**Action Items**
+- **Adnane Ezouhri**: Review the sprint's progress as updated by Ben and determine if there are any areas requiring immediate attention or additional support.
+- **Joslin Some**: Continue development on the initial login view for the mobile application, aiming for a prototype ready for review by the next meeting.
+
+**Notes**
+- The team expressed satisfaction with the current pace and direction of the sprint.
+- Adnane's reintroduction to the project's progress was seamless, with no immediate issues identified that would impede ongoing tasks.
+- The development of the mobile app's login view is a critical milestone for this sprint, highlighting the importance of Joslin's task.
 
 ___
 ## Meeting 02-14-2024
