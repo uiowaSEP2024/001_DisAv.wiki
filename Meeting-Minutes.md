@@ -1,4 +1,29 @@
 <!Newer meetings to be put on top>
+## Meeting 02-19-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The focus of this meeting was to ensure that all team members were progressing well with their assigned issues. Additionally, there was an educational exchange on testing practices, specifically on mocking tests with Jest for mobile app development. Adnane shared his progress on the development of the preference page.
+
+**Highlights**
+- Conducted a roundtable to touch base on the current status of issues assigned to each team member, ensuring everyone is on track.
+- Ben provided a hands-on tutorial to Joslin on how to implement mocking tests using Jest for the mobile application, covering best practices and effective strategies for testing.
+- Adnane discussed his ongoing work on developing the preference page, outlining the features being implemented and any challenges encountered.
+
+**Action Items**
+- **Ben DeSollar & Joslin Some**: Collaborate on integrating the learned testing methodologies into the mobile app's development process. Aim to improve test coverage and efficiency by the end of the current sprint.
+- **Adnane Ezouhri**: Continue with the development of the preference page, ensuring to incorporate feedback from the team to enhance usability and functionality. Target completion by the next meeting.
+- **All Members**: Review and update their assigned issues in the project tracking tool. Ensure that any blockers or challenges are communicated to the team promptly.
+
+**Notes**
+- Emphasized the importance of thorough testing within the development lifecycle, especially for new features like the preference page.
+- Acknowledged the value of knowledge sharing sessions like the one conducted by Ben, encouraging more such sessions in the future to foster team growth and efficiency.
+
+___
 ## Meeting 02-14-2024
 
 **Attendees**
@@ -27,7 +52,7 @@ In today's session, we engaged in a comprehensive discussion about the current c
 
 
 ---
-## Meeting 02-13-2024
+## Meeting 02-12-2024
 
 **Attendees**
 - Joslin Some
@@ -54,7 +79,7 @@ Today's meeting focused on the creation and prioritization of new issues for the
 
 
 ---
-## Meeting 12-02-2024
+## Meeting 12-09-2024
 
 **Attendees**
 - Joslin Some
