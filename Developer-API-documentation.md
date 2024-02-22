@@ -54,3 +54,36 @@ Below is an example function that can be integrated into your React components o
       preferredTasks: preferredTasks
     }).then(r=> {//add code that happens after update (r.data will get response)}).catch(err=>{console.log(err)})
 ```
+## put user/update-task-frequency 
+```javascript
+ const response = await axios.put('http://localhost:3002/user/update-task-frequency', {
+        username: username,
+        taskFrequency: 3000 //this is a integer in mili seconds,
+      });
+```
+## put user/update-work-preferences
+```javascript
+ const response = await axios.put('http://localhost:3002/user/update-work-preferences', {
+        username: username,
+        workPreferences: "I work on software development" //this is a string describing what work the user does
+      });
+```
+
+## put user/update-reading-preferences
+```javascript
+ const response = await axios.put('http://localhost:3002/user/update-reading-preferences', {
+        username: username,
+        readingPreferences: "I want to read on software development" //this is a string describing what kind of books wants
+      });
+```
+
+## put user/update-all-preferences This lets you update all at once
+```javascript
+ const response = await axios.put('http://localhost:3002/user/update-all-preferences', {
+        username: username,
+        preferredTasks, //dict {work: true, reading: false ......}
+         taskFrequency, // int time in ms
+        workPreferences, //string explaining work
+       readingPreferences //string describing book interests
+      });
+```
