@@ -36,6 +36,7 @@ The main agenda for today's meeting was to discuss the sprint retrospective, foc
 ## Conclusion
 The team reaffirmed its commitment to improving communication, project management, and issue tracking based on the insights gained from the sprint ret
 
+View more details on our [sprint 2 retrospective page](https://github.com/uiowaSEP2024/001_DisAv/wiki/Sprint-2#sprint-retrospective---sprint-2)
 ___
 ## Meeting 02-19-2024
 
