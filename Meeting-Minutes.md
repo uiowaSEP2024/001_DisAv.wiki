@@ -1,5 +1,5 @@
 <!Newer meetings to be put on top>
-# Meeting Minutes - February 23
+# Meeting 02-23-2024
 
 ## Attendees
 - Joslin Some
