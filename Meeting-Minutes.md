@@ -1,39 +1,39 @@
 <!Newer meetings to be put on top>
 # Meeting 02-23-2024
 
-## Attendees
+**Attendees**
 - Joslin Some
 - Ben DeSollar
 - Adnane Ezouhri
 
-## Agenda
+**Agenda**
 The main agenda for today's meeting was to discuss the sprint retrospective, focusing on our achievements, challenges faced during the sprint, and strategies for improvement in future sprints.
 
-## Discussion Points
+**Discussion Points**
 
-### Sprint Retrospective Review
+**Sprint Retrospective Review**
 - Reviewed the accomplishments and key milestones achieved during the sprint.
 - Discussed the challenges encountered, with a particular focus on communication issues and task duplication.
 - Analyzed the effectiveness of solutions implemented to address the challenges, such as the introduction of a `CODEOWNERS` file and the refinement of our issue management process.
 
-### Achievements
+**Achievements**
 - Acknowledged the significant progress made in enhancing user experience across web, mobile, and extension platforms.
 - Commended the team for effective project management and the successful integration of new backend APIs for user preferences.
 
-### Challenges and Solutions
+**Challenges and Solutions**
 - Identified communication as a major challenge, leading to duplicated efforts and a late start in development activities.
 - Agreed on the need for a more structured approach to issue management and task assignments to prevent future overlaps and ensure a smoother workflow.
 
-### Future Strategies
+**Future Strategies**
 - Emphasized the importance of maintaining the "TODO" and "In Progress" statuses in our project backlog to enhance transparency and accountability.
 - Discussed the potential benefits of more frequent check-ins and updates within the team to ensure everyone is aligned and informed about project progress.
 
-## Action Items
+**Action Items**
 - **All Members**: Commit to regularly updating issue statuses and providing brief daily updates on progress and challenges.
 - **Joslin Some**: To organize a workshop on effective use of the `CODEOWNERS` file and GitHub issue management practices.
 - **Ben DeSollar and Adnane Ezouhri**: To review and suggest improvements to the current communication channels and project management tools.
 
-## Conclusion
+**Conclusion**
 The team reaffirmed its commitment to improving communication, project management, and issue tracking based on the insights gained from the sprint ret
 
 View more details on our [sprint 2 retrospective page](https://github.com/uiowaSEP2024/001_DisAv/wiki/Sprint-2#sprint-retrospective---sprint-2)
