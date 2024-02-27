@@ -87,3 +87,107 @@ Below is an example function that can be integrated into your React components o
        readingPreferences //string describing book interests
       });
 ```
+### Update Frozen Browsing Status
+
+- **Endpoint:** `user/update-frozen-browsing`
+- **Method:** `PUT`
+- **Description:** Update a user's frozen browsing status including when it was last frozen and until when it will be frozen.
+- **Request:**
+
+```javascript
+axios.put('http://localhost:3002/user/update-frozen-browsing', {
+  username: 'username',
+  frozenBrowsing: true, // Boolean indicating if browsing is frozen
+  lastFrozen: '2023-01-02T10:00:00.000Z', // ISO date string of last time browsing was frozen
+  frozenUntil: '2023-01-09T10:00:00.000Z', // ISO date string indicating until when browsing will be frozen
+});
+```
+
+### Create a New Task
+
+- **Endpoint:** ` task/create`
+- **Method:** `POST`
+- **Description:** Create a new task for a user.
+- **Request:**
+
+```javascript
+axios.post('http://localhost:3002/task/create', {
+  username: 'username',
+  taskType: 'Reading, exercise....',
+  date: '2023-01-01',
+  startTime: '10:00',
+  endTime: '11:00',
+  duration: 60,
+  points: 10,
+});
+```
+
+### Update an Existing Task
+
+- **Endpoint:** `/task/update`
+- **Method:** `PUT`
+- **Description:** Update details of an existing task.
+- **Request:**
+
+```javascript
+axios.put('http://localhost:3002/task/update', {
+  id: 'taskId',
+  username: 'username',
+  taskType: 'Reading, exercise....',
+  date: '2023-01-02',
+  startTime: '11:00',
+  endTime: '12:00',
+  duration: 60,
+  points: 20,
+});
+```
+
+### Retrieve All Tasks
+
+- **Endpoint:** `task/get-all`
+- **Method:** `GET`
+- **Description:** Fetch all tasks from the database.
+- **Request:**
+
+```javascript
+axios.get('http://localhost:3002/task/get-all');
+```
+
+### Retrieve a Task by ID
+
+- **Endpoint:** `/task/get-by-id`
+- **Method:** `GET`
+- **Description:** Fetch a specific task by its ID.
+- **Request:**
+
+```javascript
+axios.get('http://localhost:3002/task/get-by-id', {
+  params: { id: 'taskId' },
+});
+```
+
+### Retrieve Tasks by Type
+
+- **Endpoint:** `/task/get-by-type`
+- **Method:** `GET`
+- **Description:** Fetch tasks filtered by their type.
+- **Request:**
+
+```javascript
+axios.get('http://localhost:3002/task/get-by-type', {
+  params: { taskType: 'taskType' },
+});
+```
+
+### Retrieve Tasks by Username
+
+- **Endpoint:** `/task/get-by-username`
+- **Method:** `GET`
+- **Description:** Fetch tasks associated with a specific username.
+- **Request:**
+
+```javascript
+axios.get('http://localhost:3002/task/get-by-username', {
+  params: { username: 'username' },
+});
+```
