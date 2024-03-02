@@ -87,6 +87,7 @@ Below is an example function that can be integrated into your React components o
        readingPreferences //string describing book interests
       });
 ```
+## API Endpoints
 ### Update Frozen Browsing Status
 
 - **Endpoint:** `user/update-frozen-browsing`
@@ -98,8 +99,8 @@ Below is an example function that can be integrated into your React components o
 axios.put('http://localhost:3002/user/update-frozen-browsing', {
   username: 'username',
   frozenBrowsing: true, // Boolean indicating if browsing is frozen
-  lastFrozen: '2023-01-02T10:00:00.000Z', // ISO date string of last time browsing was frozen
-  frozenUntil: '2023-01-09T10:00:00.000Z', // ISO date string indicating until when browsing will be frozen
+  lastFrozen: Date object of previous freezing, // ISO date string of last time browsing was frozen
+  frozenUntil: new Date().getTime() + frozen duration, // ISO date string indicating until when browsing will be frozen
 });
 ```
 
@@ -114,9 +115,9 @@ axios.put('http://localhost:3002/user/update-frozen-browsing', {
 axios.post('http://localhost:3002/task/create', {
   username: 'username',
   taskType: 'Reading, exercise....',
-  date: '2023-01-01',
-  startTime: '10:00',
-  endTime: '11:00',
+  date: new Date(),
+  startTime: new Date().getTime(),
+  endTime: new Date().getTime + task duration 
   duration: 60,
   points: 10,
 });
@@ -134,9 +135,9 @@ axios.put('http://localhost:3002/task/update', {
   id: 'taskId',
   username: 'username',
   taskType: 'Reading, exercise....',
-  date: '2023-01-02',
-  startTime: '11:00',
-  endTime: '12:00',
+  date: new Date(),
+  startTime: new Date().getTime(),
+  endTime: new Date().getTime + task duration 
   duration: 60,
   points: 20,
 });
