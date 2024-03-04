@@ -1,25 +1,25 @@
 <!Newer meetings to be put on top>
-# Meeting Minutes - February 24
+## Meeting Minutes - February 24
 
-## Attendees
+**Attendees**
 - Joslin Some
 - Ben DeSollar
 - Adnane Ezouhri
 
-## Agenda
+**Agenda**
 The primary focus of the meeting was to identify and create new issues for the upcoming sprint, ensuring a clear direction and assignment of tasks for the team.
 
-## Discussion Points
+**Discussion Points**
 - Reviewed the outstanding tasks from the previous sprint and determined their status for the upcoming sprint.
 - Brainstormed new feature ideas, enhancements, and bug fixes that need to be addressed.
 - Discussed priorities for the upcoming sprint, taking into consideration the product roadmap and feedback from stakeholders.
 
-## Issue Creation
+**Issue Creation**
 - Joslin took the lead in transferring the compiled list of issue prospects into GitHub issues.
 - The team agreed on a set of labels for issues to categorize them appropriately for better tracking and visibility.
 - Discussed assigning issues based on expertise and current workload to ensure balanced distribution of tasks.
 
-## Action Items
+**Action Items**
 - **Joslin Some**: Create GitHub issues for the new sprint, ensuring all necessary details and labels are included.
 - **All Members**: Review the newly created issues, add any additional information if necessary, and assign themselves to the issues they will be working on.
 
