@@ -1,5 +1,5 @@
 <!Newer meetings to be put on top>
-## Meeting 02-25-2024
+## Meeting 02-26-2024
 
 **Attendees**
 - Joslin Some
@@ -26,7 +26,7 @@ The main agenda for today's meeting was to review the recently created issues fo
 - **Joslin Some**: Begin work on developing the necessary API endpoints for tasks outlined for this sprint, with a focus on meeting the requirements laid out during the issue creation process.
 
 ___
-## Meeting 02-23-2024
+## Meeting 02-24-2024
 
 **Attendees**
 - Joslin Some
