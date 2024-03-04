@@ -1,4 +1,34 @@
 <!Newer meetings to be put on top>
+## Meeting 03-02-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The agenda was to discuss the bugs discovered in the current sprint, including server-side GET request issues and logout inconsistencies on the mobile app. 
+
+**Discussion Points**
+
+**Bug Discovery**
+- The team reported critical bugs affecting the server and mobile app functionality.
+
+**Server-Side Issues**
+- There were failing GET requests on the server side that need immediate attention.
+
+**Mobile App Concerns**
+- A changing hash issue was discovered when logging out on the mobile app, potentially affecting user experience and security.
+
+**Action Items**
+- **Joslin Some**: Take point on addressing the server-side GET request bugs.
+- **Ben DeSollar**: Investigate and resolve the changing hash issue upon logout on the mobile app.
+- **Adnane Ezouhri**: Focus on creating the tasks and rewards page for the mobile app, ensuring it meets the defined user experience standards.
+
+**Conclusion**
+The meeting wrapped up with clear responsibilities assigned for bug fixes and feature development. The team prioritized addressing the
+
+___
 ## Meeting 02-28-2024
 
 **Attendees**
