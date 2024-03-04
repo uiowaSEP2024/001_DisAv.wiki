@@ -1,5 +1,32 @@
 <!Newer meetings to be put on top>
-## Meeting Minutes - February 24
+## Meeting 02-25-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The main agenda for today's meeting was to review the recently created issues for the new sprint and to ensure they align with the team's expectations and project objectives.
+
+**Discussion Points**
+
+**Issue Review**
+- The team went through each issue in detail, confirming that all the necessary information, including descriptions, labels, and acceptance criteria, was accurate and complete.
+
+**Burndown Chart Proposal**
+- Ben proposed the creation of a burndown chart to better track progress and visualize the sprint's work, following the suggestions from our in-class retrospective.
+- The team agreed on the utility of a burndown chart for managing the sprint and identifying any blockers early.
+
+**Task API Endpoints**
+- Joslin discussed the need for new API endpoints specific to tasks required for this sprint, outlining the scope and functionality needed.
+
+**Action Items**
+- **Adnane Ezouhri**: Take responsibility for creating the burndown chart to track sprint progress, ensuring it's updated regularly with the latest issue statuses.
+- **Joslin Some**: Begin work on developing the necessary API endpoints for tasks outlined for this sprint, with a focus on meeting the requirements laid out during the issue creation process.
+
+___
+## Meeting 02-23-2024
 
 **Attendees**
 - Joslin Some
