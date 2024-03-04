@@ -1,4 +1,32 @@
 <!Newer meetings to be put on top>
+## Meeting Minutes - 02-28-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The team convened to discuss the progress through the current sprint, addressing specific challenges encountered and sharing updates on individual tasks.
+
+**Discussion Points**
+
+**Sprint Progress Overview**
+- Each team member provided an update on their sprint tasks, with a focus on completed work and any impediments faced.
+
+**Burndown Chart Discussion**
+- Adnane shared that he started working on the burndown chart but encountered issues integrating milestones.
+- Ben advised making the burndown chart date-based for each sprint to provide a more accurate representation of progress and to avoid overreliance on milestones.
+
+**API and Extension Development Update**
+- Joslin reported that he had successfully completed the API endpoints for tasks needed in the sprint.
+- He also started work on developing the extension, outlining the next steps and expected outcomes.
+
+**Action Items**
+- **Adnane Ezouhri**: Refine the burndown chart to be date-based and include sprint-specific data points for a clearer progress trajectory.
+- **Joslin Some**: Continue development on the extension, ensuring it aligns with the functionalities of the newly completed API endpoints.
+
+___
 ## Meeting 02-26-2024
 
 **Attendees**
