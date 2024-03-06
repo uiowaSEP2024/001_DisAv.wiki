@@ -22,7 +22,7 @@ Download the Expo client app on your iOS or Android device from the respective a
 Clone the mobile app repository to your local machine using your preferred method (SSH or HTTPS). Navigate to the desired folder and run:
 
 ```bash
-git clone [repository_url](https://github.com/uiowaSEP2024/001_DisAv.git)
+git clone https://github.com/uiowaSEP2024/001_DisAv.git
 ```
 
 ### Step 2: Install Dependencies
