@@ -7,6 +7,32 @@
 - Adnane Ezouhri
 
 **Agenda**
+The team gathered to outline the future trajectory of the project, focusing on the functionality and design of reading and exercise tasks.
+
+**Discussion Points**
+
+**Project Direction**
+- A comprehensive discussion was held to chart out the long-term vision and immediate next steps for the project's development.
+
+**Reading and Exercise Tasks**
+- The team agreed upon how reading tasks should be structured, including the integration of progress tracking and reward systems.
+- For exercise tasks, the team decided on the mechanics of task tracking, user engagement strategies, and data representation.
+
+**Design and Functionality**
+- The team focused on the user experience, considering how users would interact with reading and exercise tasks.
+- Key features, such as notifications, reminders, and motivational elements, were planned to enhance task engagement.
+
+**Action Items**
+- **
+
+## Meeting 03-02-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
 The agenda was to discuss the bugs discovered in the current sprint, including server-side GET request issues and logout inconsistencies on the mobile app. 
 
 **Discussion Points**
