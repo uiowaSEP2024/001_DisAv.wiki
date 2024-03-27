@@ -1,5 +1,38 @@
 <!Newer meetings to be put on top>
-## Meeting 03-02-2024
+## Meeting 03-06-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The focus of today's meeting was to work collaboratively on the burndown chart, create and assess new issues for the current sprint, and review past sprint charts for self-feedback.
+
+**Discussion Points**
+
+**Burndown Chart Completion**
+- Adnane presented the completed burndown chart, which the team reviewed for accuracy and effectiveness in tracking the current sprint progress.
+
+**Issue Creation and Grading**
+- The team created additional issues that were identified as necessary for the sprint and graded them based on priority and complexity.
+
+**Sprint Chart Review**
+- The team examined burndown charts from past sprints to evaluate our sprint planning and execution, identifying areas for improvement.
+
+**Feedback Session**
+- Each team member provided feedback on the sprint progress and discussed strategies to enhance efficiency and productivity for the remainder of the sprint.
+
+**Action Items**
+- **All Members**: Contribute to the refinement of newly created issues and continue monitoring progress via the burndown chart.
+- **Adnane Ezouhri**: Ensure the burndown chart is updated daily to reflect the team's progress accurately.
+- **Joslin Some and Ben DeSollar**: Utilize the feedback from past sprint reviews to guide the completion of current sprint tasks.
+
+**Conclusion**
+The meeting concluded with a productive feedback session and a clear understanding of the remaining sprint tasks. With the burndown chart now in place, the team is well-equipped to track progress and make adjustments as needed.
+``
+
+## Meeting 03-04-2024
 
 **Attendees**
 - Joslin Some
