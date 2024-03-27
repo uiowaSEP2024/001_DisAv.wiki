@@ -1,4 +1,40 @@
 <!Newer meetings to be put on top>
+## Meeting 03-16-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The team dedicated this meeting to a comprehensive review of the entire work pipeline, focusing particularly on the web extension and mobile app, to ensure readiness for the upcoming midterm presentations. The emphasis was on conducting thorough testing across platforms.
+
+**Discussion Points**
+
+**Work Pipeline Review**
+- Initiated the meeting with an overview of the project’s current status, detailing each segment of the work pipeline.
+- Evaluated the progress made against the project roadmap and identified any areas requiring additional attention or effort.
+
+**Web Extension Testing**
+- Conducted an in-depth testing session for the web extension, scrutinizing functionality, user experience, and integration points.
+- Identified minor bugs and discussed potential fixes, assigning responsibilities for addressing these issues promptly.
+
+**Mobile App Assessment**
+- Reviewed the mobile application’s features, performance, and overall user experience, conducting live tests to validate functionality.
+- Highlighted areas for improvement, particularly in UI/UX and performance optimization, and agreed on a plan for immediate action.
+
+**Preparation for Midterm Presentations**
+- Discussed the structure and content of the midterm presentations, ensuring that all key project aspects and achievements are adequately covered.
+- Assigned roles for the presentation, with each team member responsible for showcasing different components of the project.
+
+**Action Items**
+- **Joslin Some**: Oversee the resolution of identified issues in the web extension and finalize presentation content related to this component.
+- **Ben DeSollar**: Lead the efforts to refine the mobile app, implementing the agreed-upon improvements and preparing for the demo during the presentation.
+- **Adnane Ezouhri**: Coordinate the testing efforts, ensuring all fixes are implemented effectively and revising the testing protocols as necessary.
+
+**Conclusion**
+The meeting concluded with a clear action plan aimed at polishing the project for the midterm presentations. The team demonstrated commitment to thorough testing and quality assurance, ensuring that all components meet the expected standards.
+
 ## Meeting 03-13-2024
 
 **Attendees**
