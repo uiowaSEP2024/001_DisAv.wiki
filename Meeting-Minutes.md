@@ -1,4 +1,32 @@
 <!Newer meetings to be put on top>
+## Meeting 03-20-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The main goal for today's meeting was to collaboratively work on creating and refining the slides for the upcoming midterm presentations, ensuring all critical aspects of the project are effectively highlighted.
+
+**Discussion Points**
+
+**Slide Deck Structure**
+- The team agreed on a comprehensive structure for the presentation, ensuring a logical flow that covers the project overview, achievements, challenges, and future plans.
+- Decided on a uniform design and theme for the slides to maintain consistency and professionalism throughout the presentation.
+
+**Content Distribution**
+- Joslin focused on slides related to the project management aspects, including the work pipeline and team coordination efforts.
+- Ben took responsibility for slides covering the technical details and achievements on the mobile app, emphasizing user experience enhancements.
+- Adnane prepared content related to the web development and testing strategies implemented, highlighting the success in achieving robust and reliable web functionalities.
+
+**Visuals and Demonstrations**
+- The team discussed the incorporation of visuals, including charts, graphs, and screenshots, to make the presentation more engaging.
+- Agreed on including live demonstrations of the web extension and mobile app to showcase functionality and user interface.
+
+**Rehearsal Plan**
+- Scheduled a rehearsal session to practice the presentation, allowing time to make any necessary adjustments based on feedback.
+
 ## Meeting 03-16-2024
 
 **Attendees**
