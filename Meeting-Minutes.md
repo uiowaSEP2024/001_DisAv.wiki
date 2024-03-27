@@ -1,4 +1,36 @@
 <!Newer meetings to be put on top>
+## Meeting 03-22-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The agenda for today’s meeting was to finalize the slide decks for the midterm presentations, review recent changes made to the web UI, and discuss the progress and future plans for reading tasks within the project.
+
+**Discussion Points**
+
+**Slide Deck Finalization**
+- The team reviewed the compiled slide decks, ensuring that all sections were complete, cohesive, and accurately reflected the project's scope and achievements.
+- Minor adjustments were made for clarity and visual appeal, with particular attention paid to ensuring that the live demonstration slides were set up correctly.
+
+**Web UI Enhancements**
+- Adnane presented the latest updates to the web UI, showcasing improvements aimed at enhancing user experience and functionality.
+- The team provided feedback on the UI changes, with discussions on how these enhancements align with the overall project goals and user needs.
+
+**Reading Tasks Progress**
+- Joslin led a discussion on the current state of the reading tasks feature, highlighting recent developments and challenges encountered.
+- The team brainstormed strategies for advancing the reading tasks functionality, considering user engagement, tracking progress, and integrating rewards.
+
+**Action Items**
+- **All Members**: Review the finalized slide deck independently and prepare for the presentation, focusing on their assigned sections and the live demonstrations.
+- **Adnane Ezouhri**: Implement any agreed-upon tweaks to the web UI based on the team’s feedback and ensure the changes are reflected in the project documentation.
+- **Joslin Some**: Outline a development plan for the next phase of the reading tasks feature, incorporating feedback from today’s discussion.
+
+**Conclusion**
+The meeting concluded with the slide decks for the midterm presentations finalized and a clear direction for immed
+
 ## Meeting 03-20-2024
 
 **Attendees**
