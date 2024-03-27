@@ -1,4 +1,35 @@
 <!Newer meetings to be put on top>
+## Meeting 03-13-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+Despite being on break, the team convened to discuss the current progress of the project. The focus was on Joslin's updates regarding the extension redirection work, with Adnane and Ben providing feedback for potential enhancements.
+
+**Discussion Points**
+
+**Extension Redirection Updates**
+- Joslin shared the latest developments on the extension redirection functionality, detailing the current state and any challenges faced.
+- The feature aims to enhance user experience by providing seamless navigation within the application.
+
+**Feedback and Improvements**
+- Adnane and Ben suggested several potential improvements to the extension redirection feature, focusing on user interface enhancements and performance optimization.
+- The team discussed the feasibility of these improvements and planned for their integration into the development timeline.
+
+**Work Plan Over Break**
+- There was a unanimous agreement that active work on the project would be paused over the break, allowing the team to recharge.
+- The team committed to resuming full-scale development efforts immediately following the break, with refreshed focus and energy.
+
+**Action Items**
+- **Joslin Some**: Consider the feedback received and outline a plan for integrating the suggested improvements into the extension redirection feature.
+- **All Members**: Take the break period to rest, with the understanding that any ideas or insights that come up during this time will be discussed when work resumes.
+
+**Conclusion**
+The meeting concluded with a positive outlook on the progress made so far and an agreed-upon pause in active development over the break. The team looks forward to resuming work with renewed vigor and implementing the discussed enhancements to the extension redirection functionality.
+
 ## Meeting 03-08-2024
 
 **Attendees**
