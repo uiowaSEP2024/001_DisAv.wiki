@@ -1,4 +1,36 @@
 <!Newer meetings to be put on top>
+## 03-25-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The team convened to discuss and clarify the implementation strategy for the reading tasks feature within the project. A significant part of the discussion was dedicated to evaluating potential APIs that could be integrated to enhance this functionality.
+
+**Discussion Points**
+
+**Clarification on Reading Tasks Implementation**
+- The team engaged in an in-depth discussion to align their understanding and expectations regarding the functionality, user experience, and technical requirements of the reading tasks feature.
+- Key considerations included task tracking, user engagement mechanisms, and the overall integration within the existing project infrastructure.
+
+**API Exploration for Reading Tasks**
+- An exploration of various APIs suitable for retrieving book information, recommendations, and related metadata was conducted.
+- Each team member shared insights and findings from their preliminary research on potential APIs that could be leveraged to enrich the reading tasks feature.
+
+**Decision on Google Books API**
+- After reviewing several options, the team unanimously agreed on utilizing the Google Books API for displaying book information within the reading tasks feature.
+- The decision was based on the comprehensive data offered by the Google Books API, including access to a vast library of book titles, authors, descriptions, and cover images, which are essential for the envisioned reading tasks functionality.
+
+**Action Items**
+- **Joslin Some**: To initiate the integration process of the Google Books API, starting with the development of a prototype to demonstrate basic functionality.
+- **Ben DeSollar and Adnane Ezouhri**: To assist in the API integration process by researching best practices for using the Google Books API and identifying potential challenges in the implementation.
+- **All Members**: Conduct a follow-up meeting to review the prototype and plan further development based on initial tests and feedback.
+
+**Conclusion**
+The meeting closed with a clear decision to implement the reading tasks feature using the Google Books API. The team is committed to working collaboratively on this new venture, starting with the development and testing of a prototype to ensure a smooth integration process.
+
 ## Meeting 03-22-2024
 
 **Attendees**
