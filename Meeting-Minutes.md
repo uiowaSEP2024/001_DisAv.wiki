@@ -1,4 +1,31 @@
 <!Newer meetings to be put on top>
+## Meeting 03-08-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The primary focus of today's meeting was to collaborate on various aspects of the project, with a special focus on the progress made on the web side by Adnane, specifically the development of a shop for rewards. Additionally, the team began initial discussions on deployment strategies.
+
+**Discussion Points**
+
+**Shop for Rewards Development**
+- Adnane presented the newly developed feature for the web platform—a shop for rewards where users can redeem points earned from completing tasks.
+- The team reviewed the feature to determine if it aligns with the project objectives and user needs.
+
+**Feature Evaluation**
+- A thorough discussion was held to evaluate the shop for rewards feature, considering its potential impact on user engagement and overall project vision.
+- The team acknowledged the importance of integrating such features to enhance user experience but agreed to revisit the shop's structure and rewards system for further refinement.
+
+**Deployment Considerations**
+- Ben raised the need for early planning for deployment to ensure a smooth transition when the project moves from development to live environment.
+- The team agreed on the importance of considering deployment early in the development process to identify any potential issues or requirements ahead of time.
+
+**Action Items**
+- **All Members**: Collaborate on refining the shop for rewards feature, focusing on its integration w
+
 ## Meeting 03-06-2024
 
 **Attendees**
