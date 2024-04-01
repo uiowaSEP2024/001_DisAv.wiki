@@ -1,4 +1,40 @@
 <!Newer meetings to be put on top>
+## Meeting 03-27-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The team convened to reevaluate the functionality of reading and exercise tasks across platforms, leading to pivotal decisions about the direction of these features. This meeting aimed to optimize the user experience by tailoring features to the most suitable platforms.
+
+**Discussion Points**
+
+**Reevaluation of Task Suitability**
+- After a thorough discussion, the team concluded that reading tasks would be more impactful and user-friendly on the web platform, while exercise tasks would better serve the mobile user base due to the inherent nature of these activities.
+- The decision was influenced by considerations of user engagement, practicality, and the overall goal of enhancing the user experience on each platform.
+
+**Division of Feature Development**
+- Given the decision to specialize task features by platform, the team outlined a plan for the development and enhancement of these tasks accordingly.
+
+**Development Plans**
+
+**Ben's Focus on Exercise Tasks for Mobile**
+- Ben took the initiative to start developing exercise tasks for the mobile platform, including the integration of a pedometer and functionality for tracking jumping jacks.
+- The aim is to leverage mobile-specific capabilities, such as sensor data, to engage users in physical activities through the app.
+
+**Adnane's Progress on Displaying Books for Web**
+- Adnane continued his focus on enriching the web platform with the reading tasks feature, particularly enhancing the display of books using data fetched from the Google Books API.
+- Efforts are concentrated on creating an immersive and informative reading task experience for web users.
+
+**Joslin's Completion of Google Books API Integration**
+- Joslin successfully finalized the integration of the Google Books API, enabling robust search functionality for books within the web platform's reading tasks feature.
+- This integration marks a significant milestone in providing valuable content and resources for users engaged in reading tasks.
+
+**Action Items**
+- **Ben DeSollar**: Proceed with the development of exercise ta
+
 ## Meeting 03-25-2024
 
 **Attendees**
