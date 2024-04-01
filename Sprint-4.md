@@ -24,3 +24,5 @@
 - In the next sprint, we aim to achieve a more consistent work pace, recognizing the need to balance development efforts with other responsibilities effectively.
 - We will strive to minimize inactive periods, ensuring steady and continuous progress on our project tasks.
 
+### Burn down chart
+<img width="491" alt="Screenshot 2024-04-01 at 10 19 56 AM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/57ed6df3-1fb3-4423-b67b-175709b29958">
