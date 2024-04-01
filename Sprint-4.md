@@ -8,6 +8,7 @@
 
 ### Web
 - Completed the development of the reading task feature, allowing users to add books from the Google Books API and create summaries.
+
 ![ScreenRecording2024-03-30at12 34 49AM-ezgif com-video-to-gif-converter](https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/32a8b70d-7274-41e9-b358-297ba965e996)
 <img width="640" alt="Screenshot 2024-04-01 at 11 38 17 AM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/2b7957de-e194-4fa0-b359-cb431bab29da">
 <img width="607" alt="Screenshot 2024-04-01 at 11 38 42 AM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/db3dc971-536b-436c-b8a8-620ce30ef5b7">
