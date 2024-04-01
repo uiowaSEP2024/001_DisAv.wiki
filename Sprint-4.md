@@ -25,4 +25,5 @@
 - We will strive to minimize inactive periods, ensuring steady and continuous progress on our project tasks.
 
 ### Burn down chart
-<img width="491" alt="Screenshot 2024-04-01 at 10 19 56 AM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/57ed6df3-1fb3-4423-b67b-175709b29958">
+
+<img width="506" alt="Screenshot 2024-04-01 at 10 20 29 AM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/6f0b3217-da48-4542-9c10-b5bda08f70e5">
