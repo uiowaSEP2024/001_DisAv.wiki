@@ -1,4 +1,87 @@
 <!Newer meetings to be put on top>
+
+## Meeting 04-05-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The team gathered to discuss recent updates and enhancements to the project's dashboard, as well as improvements to testing methodologies and ongoing development tasks.
+
+**Discussion Points**
+
+**Dashboard Updates**
+- Joslin provided an overview of the recent enhancements made to the project's dashboard, including improvements to the user interface and functionality.
+- The team discussed the impact of these updates on user experience and reviewed feedback from recent user testing sessions.
+
+**Testing Enhancements**
+- Adnane shared insights into recent enhancements made to testing practices, including achieving 100% test coverage for various components.
+- The team discussed the importance of comprehensive testing in ensuring the stability and reliability of the project.
+
+**Ongoing Development Tasks**
+- Ben provided updates on ongoing development tasks related to the mobile app, including updates to the CustomAlert component styling and adjustments to task fetch intervals.
+- The team discussed strategies for optimizing performance and user engagement in the mobile app.
+
+**Action Items**
+- **Joslin Some**: Continue monitoring user feedback and iterating on dashboard improvements as needed.
+- **Adnane Ezouhri**: Maintain focus on testing practices and strive for continuous improvement in test coverage and effectiveness.
+- **Ben DeSollar**: Continue development tasks on the mobile app, focusing on performance optimization and UI enhancements.
+
+---
+
+## Meeting 04-03-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The agenda for today's meeting was to review recent updates to the project's backend, including the addition of APIs for badges, summaries, and XP points, as well as resolving issues with tests.
+
+**Discussion Points**
+
+**Backend API Updates**
+- Joslin provided an overview of recent backend API updates, including the addition of APIs for badges, summaries, and XP points.
+- The team discussed the impact of these updates on frontend functionality and user experience.
+
+**Testing Fixes**
+- Joslin addressed recent issues with tests and discussed the steps taken to resolve them, ensuring the stability and reliability of the testing suite.
+- The team reviewed the importance of maintaining robust testing practices to catch bugs and regressions early in the development process.
+
+**Action Items**
+- **Joslin Some**: Continue monitoring backend API functionality and addressing any issues that arise.
+- **All Members**: Maintain a focus on testing practices and collaborate to ensure the stability and reliability of the project's codebase.
+
+---
+
+## Meeting 04-01-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The primary focus of today's meeting was to discuss recent updates to the project's frontend, including improvements to the dashboard and the addition of features such as website whitelisting.
+
+**Discussion Points**
+
+**Frontend Updates**
+- Joslin provided an overview of recent frontend updates, including enhancements to the dashboard and the addition of website whitelisting functionality.
+- The team discussed the impact of these updates on user experience and project goals.
+
+**Website Whitelisting**
+- Joslin explained the rationale behind adding website whitelisting functionality and discussed its potential benefits for users.
+- The team brainstormed ideas for further improving website whitelisting features and integrating them seamlessly into the project.
+
+**Action Items**
+- **Joslin Some**: Continue monitoring user feedback and iterating on frontend improvements, including website whitelisting functionality.
+- **All Members**: Collaborate to identify further opportunities for enhancing user experience and project functionality, ensuring alignment with project goals and objectives.
+
+___
 ## Meeting 03-27-2024
 
 **Attendees**
