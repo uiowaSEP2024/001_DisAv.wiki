@@ -1,5 +1,134 @@
 <!Newer meetings to be put on top>
+## Meeting 04-12-2024
 
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+Today's meeting focused on discussing progress on ongoing development tasks, conducting a sprint retrospective, and creating the burndown chart.
+
+**Discussion Points**
+
+**Backend Updates**
+- Joslin provided an overview of recent backend updates, including improvements to API functionality and bug fixes.
+- The team discussed the impact of these updates on project stability and user experience.
+
+**Frontend Enhancements**
+- Ben shared insights into recent enhancements to mobile Ui and exercise functionality, including improvements to UI components and user interactions.
+- The team discussed the importance of maintaining a consistent user experience across different platforms and devices.
+
+**Progress on Development Tasks**
+- Adnane provided updates on progress made on ongoing development tasks, including testing enhancements and feature implementations.
+- The team discussed strategies for prioritizing tasks and ensuring timely delivery of project milestones.
+
+**Sprint Retrospective**
+- The team conducted a retrospective on the recently concluded sprint, discussing what went well, what could be improved, and any lessons learned.
+- Key points from the retrospective were documented for future reference and improvement.
+
+**Creating the Burndown Chart**
+- Following the retrospective, the team worked together to create the burndown chart, visualizing progress made during the sprint and identifying any deviations from the planned trajectory.
+- The burndown chart will serve as a valuable tool for tracking project progress and making informed decisions in future sprints.
+
+**Action Items**
+- **Joslin Some**: Continue monitoring backend functionality and addressing any issues that arise, while also collaborating with the frontend team to ensure alignment between backend and frontend components.
+- **Ben DeSollar**: Continue development tasks on the frontend, focusing on UI improvements and user interactions.
+- **Adnane Ezouhri**: Maintain focus on testing practices and strive for continuous improvement in test coverage and effectiveness, while also collaborating with other team members to address any blockers or challenges.
+
+---
+
+## Meeting 04-12-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+Today's meeting focused on reviewing recent updates to the project's backend and frontend, discussing progress on ongoing development tasks, and planning for future sprints.
+
+**Discussion Points**
+
+**Backend Updates**
+- Joslin provided an overview of recent backend updates, including improvements to API functionality and bug fixes.
+- The team discussed the impact of these updates on project stability and user experience.
+
+**Frontend Enhancements**
+- Ben shared insights into recent frontend enhancements, including improvements to UI components and user interactions.
+- The team discussed the importance of maintaining a consistent user experience across different platforms and devices.
+
+**Progress on Development Tasks**
+- Adnane provided updates on progress made on ongoing development tasks, including testing enhancements and feature implementations.
+- The team discussed strategies for prioritizing tasks and ensuring timely delivery of project milestones.
+
+**Action Items**
+- **Joslin Some**: Continue monitoring backend functionality and addressing any issues that arise, while also collaborating with the frontend team to ensure alignment between backend and frontend components.
+- **Ben DeSollar**: Continue development tasks on the frontend, focusing on UI improvements and user interactions.
+- **Adnane Ezouhri**: Maintain focus on testing practices and strive for continuous improvement in test coverage and effectiveness, while also collaborating with other team members to address any blockers or challenges.
+
+---
+
+## Meeting 04-10-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+Today's meeting focused on reviewing recent updates to the project's frontend, discussing progress on ongoing development tasks, and planning for upcoming sprints.
+
+**Discussion Points**
+
+**Frontend Updates**
+- Joslin provided an overview of recent web updates, including improvements to UI components and user interactions.
+- The team discussed the impact of these updates on user experience and project goals.
+
+**Progress on Development Tasks**
+- Ben shared insights into progress made on ongoing mobile development tasks, including feature implementations for exercise feature and bug fixes.
+- The team discussed strategies for prioritizing tasks and ensuring timely delivery of project milestones.
+
+**Planning for Future Sprints**
+- Adnane led a discussion on planning for future sprints, including identifying key features and functionalities to prioritize in upcoming development cycles.
+- The team discussed potential challenges and opportunities for future development and brainstormed ideas for optimizing project workflows.
+
+**Action Items**
+- **Ben DeSollar**: Continue development tasks on the frontend, focusing on feature implementations and bug fixes.
+- **Adnane Ezouhri**: Lead efforts in planning for future sprints, including identifying key priorities and coordinating with other team members to ensure successful project execution.
+
+---
+
+## Meeting 04-08-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+Today's meeting focused on reviewing recent updates to the project's backend, discussing progress on ongoing development tasks, and planning for future sprints.
+
+**Discussion Points**
+
+**Backend Updates**
+- Joslin provided an overview of recent backend updates, including improvements to API functionality and database optimizations.
+- The team discussed the impact of these updates on project performance and scalability.
+
+**Progress on Development Tasks**
+- Ben shared insights into progress made on ongoing development tasks, including feature implementations and bug fixes on the frontend.
+- The team discussed strategies for coordinating frontend and backend development efforts to ensure smooth integration of project components.
+
+**Planning for Future Sprints**
+- Adnane led a discussion on planning for future sprints, including identifying key features and functionalities to prioritize in upcoming development cycles.
+- The team discussed potential challenges and opportunities for future development and brainstormed ideas for optimizing project workflows.
+
+**Action Items**
+- **Joslin Some**: Continue monitoring backend functionality and addressing any issues that arise, while also collaborating with the frontend team to ensure alignment between backend and frontend components.
+- **Ben DeSollar**: Continue development tasks on the frontend, focusing on feature implementations and bug fixes.
+- **Adnane Ezouhri**: Lead efforts in planning for future sprints, including identifying key priorities and coordinating with other team members to ensure successful project execution.
+
+___
 ## Meeting 04-05-2024
 
 **Attendees**
