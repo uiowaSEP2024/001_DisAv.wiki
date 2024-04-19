@@ -1,4 +1,67 @@
 <!Newer meetings to be put on top>
+## Meeting 04-17-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The meeting on April 15th, 2024, centered around a review of the extension code, led by Joslin. Discussions also covered the need for code reformatting and enhancing its efficiency.
+
+**Discussion Points**
+
+**Review of Extension Code**
+- Joslin provided an in-depth walkthrough of the extension codebase, highlighting its structure, functionality, and areas for improvement.
+- The team engaged in a collaborative discussion, asking questions and seeking clarification on specific code segments and design decisions.
+
+**Code Refactoring and Optimization**
+- Joslin emphasized the importance of code reformatting to improve readability and maintainability, as well as the need for optimizing performance to enhance overall efficiency.
+- The team discussed potential strategies for refactoring the codebase, such as modularization, reducing redundancy, and implementing best practices for optimization.
+
+**Action Items**
+- **Joslin Some**: Lead the effort to refactor and optimize the extension codebase, ensuring that it adheres to coding standards and performs efficiently.
+- **Ben DeSollar** and **Adnane Ezouhri**: Collaborate with Joslin to review and provide feedback on proposed code changes, as well as contribute to the refactoring process where applicable.
+
+---
+
+
+## Meeting 04-15-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+Today's meeting focused on reviewing recent updates to the project, discussing progress on ongoing development tasks, planning for the upcoming sprint, and setting priorities for deployment and user functionality enhancements.
+
+**Discussion Points**
+
+**Backend Updates**
+- Joslin provided an overview of recent backend updates, highlighting improvements to API functionality and performance optimizations.
+- The team discussed the impact of these updates on system stability and scalability.
+
+**Frontend Enhancements**
+- Ben shared insights into recent frontend enhancements, including refinements to UI components and responsiveness improvements.
+- The team discussed user feedback and potential areas for further improvement in the frontend design.
+
+**Progress on Development Tasks**
+- Adnane provided updates on progress made on ongoing development tasks, including testing enhancements and bug fixes.
+- The team discussed strategies for addressing any remaining blockers and ensuring the timely completion of tasks.
+
+**Planning for the Upcoming Sprint**
+- The team discussed priorities and goals for the upcoming sprint, outlining key features and deliverables to focus on.
+- New issues were created to track tasks for the sprint, with a focus on deployment and enhancing user functionality.
+- Tasks were assigned to team members, and timelines were established to ensure a smooth execution of the sprint plan.
+
+**Action Items**
+- **Joslin Some**: Continue monitoring backend performance and addressing any issues that arise, while also coordinating with the frontend team to ensure seamless integration between backend and frontend components.
+- **Ben DeSollar**: Focus on implementing frontend enhancements based on user feedback and design refinements, while also collaborating with other team members to address any design or usability concerns.
+- **Adnane Ezouhri**: Continue working on development tasks with a focus on testing and bug fixing, while also proactively identifying and addressing any potential issues that may arise during the sprint.
+
+---
+
 ## Meeting 04-12-2024
 
 **Attendees**
@@ -36,38 +99,7 @@ Today's meeting focused on discussing progress on ongoing development tasks, con
 - **Ben DeSollar**: Continue development tasks on the frontend, focusing on UI improvements and user interactions.
 - **Adnane Ezouhri**: Maintain focus on testing practices and strive for continuous improvement in test coverage and effectiveness, while also collaborating with other team members to address any blockers or challenges.
 
----
-
-## Meeting 04-12-2024
-
-**Attendees**
-- Joslin Some
-- Ben DeSollar
-- Adnane Ezouhri
-
-**Agenda**
-Today's meeting focused on reviewing recent updates to the project's backend and frontend, discussing progress on ongoing development tasks, and planning for future sprints.
-
-**Discussion Points**
-
-**Backend Updates**
-- Joslin provided an overview of recent backend updates, including improvements to API functionality and bug fixes.
-- The team discussed the impact of these updates on project stability and user experience.
-
-**Frontend Enhancements**
-- Ben shared insights into recent frontend enhancements, including improvements to UI components and user interactions.
-- The team discussed the importance of maintaining a consistent user experience across different platforms and devices.
-
-**Progress on Development Tasks**
-- Adnane provided updates on progress made on ongoing development tasks, including testing enhancements and feature implementations.
-- The team discussed strategies for prioritizing tasks and ensuring timely delivery of project milestones.
-
-**Action Items**
-- **Joslin Some**: Continue monitoring backend functionality and addressing any issues that arise, while also collaborating with the frontend team to ensure alignment between backend and frontend components.
-- **Ben DeSollar**: Continue development tasks on the frontend, focusing on UI improvements and user interactions.
-- **Adnane Ezouhri**: Maintain focus on testing practices and strive for continuous improvement in test coverage and effectiveness, while also collaborating with other team members to address any blockers or challenges.
-
----
+___
 
 ## Meeting 04-10-2024
 
