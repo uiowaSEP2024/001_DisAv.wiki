@@ -1,6 +1,6 @@
-# DoomScrollingStopper User Guide
+# Infinite Focous User Guide
 
-Welcome to DoomScrollingStopper, your solution to breaking the cycle of doomscrolling and regaining control over your digital habits. This user guide will walk you through the various features and functionalities of the DoomScrollingStopper project on GitHub.
+Welcome to Infinite Focous, your solution to breaking the cycle of doomscrolling and regaining control over your digital habits. This user guide will walk you through the various features and functionalities of the Infinite Focous project on GitHub.
 
 ## Table of Contents
 1. [Getting Started](#getting-started)
@@ -9,18 +9,20 @@ Welcome to DoomScrollingStopper, your solution to breaking the cycle of doomscro
 4. [Tasks Page](#tasks-page)
 5. [Reading Page](#reading-page)
 6. [Rewards Page](#rewards-page)
+7. [Web Extension](#web-extension)
+8. [Mobile Integration](#mobile-integration)
 
 ## Getting Started <a name="getting-started"></a>
-To begin using DoomScrollingStopper, you can either download the app or access the website. Follow the instructions below based on your preferred method:
+To begin using Infinite Focous, you can either download the app or access the website. Follow the instructions below based on your preferred method:
 
 ### App Download
-- Visit the [DoomScrollingStopper GitHub repository](https://github.com/yourusername/doomscrolling-stopper).
+- Visit the [Infinite Focous GitHub repository](https://github.com/yourusername/doomscrolling-stopper).
 - Navigate to the "Releases" section.
 - Download the latest release for your operating system (Windows, macOS, Linux, etc.).
 - Follow the installation instructions provided in the README file.
 
 ### Website Access
-- Visit the [DoomScrollingStopper website](https://www.doomscrollingstopper.com).
+- Visit the [Infinite Focous website](https://www.doomscrollingstopper.com).
 - Click on the "Sign Up" or "Create Account" button to begin the account creation process.
 
 ## Account Creation <a name="account-creation"></a>
@@ -30,7 +32,7 @@ Upon accessing the app or website, you will be prompted to create an account. Fo
 2. Choose your preferred frequency for redirection when doom scrolling (e.g., every 30 minutes, hourly, etc.).
 3. Complete any additional account setup steps as prompted.
 
-Once your account is created, you will gain access to the DoomScrollingStopper dashboard.
+Once your account is created, you will gain access to the Infinite Focous dashboard.
 
 ## Dashboard <a name="dashboard"></a>
 The dashboard serves as your control center for managing your doomscrolling habits. Here's what you can do from the dashboard:
@@ -58,4 +60,18 @@ The rewards page allows you to track your progress and accomplishments. Here's w
 - **View Accomplishments**: See what you've achieved in your tasks and how your browsing habits have improved.
 - **Set Goals**: Set new goals and milestones to continue your journey towards healthier digital habits.
 
-Congratulations on taking the first step towards breaking free from doomscrolling with DoomScrollingStopper! If you have any questions or encounter any issues, don't hesitate to reach out to our support team or consult the project's GitHub wiki for more information.
+## Web Extension <a name="web-extension"></a>
+Infinite Focous also offers a web extension to enhance your browsing experience and help you combat doomscrolling. Here's how to use the web extension:
+
+- **Installation**: Install the web extension compatible with your browser from the [Infinite Focous GitHub repository](https://github.com/yourusername/doomscrolling-stopper).
+- **Data Usage**: The extension will view your browser search data locally on your device; no data is stored or transmitted to external servers.
+- **Blacklisted Page Redirection**: When you browse to a blacklisted page, the extension will start a countdown based on the time you set during registration.
+- **Tasks Page**: When the countdown reaches zero, you will be redirected to the web tasks page, where your browsing will be frozen until you complete one of the tasks. Attempting to leave the site will result in redirection back to the tasks page.
+
+## Mobile Integration <a name="mobile-integration"></a>
+Infinite Focous offers seamless integration with mobile devices to provide a comprehensive solution for breaking the doomscrolling cycle. Here's how it works:
+
+- **Exercise Tasks**: When your browsing freezes on the mobile browser, you can complete exercise tasks such as walking 100 steps or doing 15 jumping jacks to unfreeze your browsing.
+- **Integration with the App**: Exercise tasks completed on the mobile browser are seamlessly integrated with the rest of the app, allowing you to track your progress and earn rewards.
+
+Congratulations on taking the first step towards breaking free from doomscrolling with Infinite Focous! If you have any questions or encounter any issues, don't hesitate to reach out to our support team or consult the project's GitHub wiki for more information.
