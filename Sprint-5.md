@@ -23,6 +23,7 @@
 - **Enhancing Coordination and Testing**: We plan to enhance our coordination efforts across different platforms and improve our testing strategies to ensure smoother rollouts of features.
 - **Continuous User Feedback Integration**: Moving forward, we aim to integrate continuous user feedback into our development process to refine and optimize our applications more effectively.
 
-### Images of New Features
-*Images to be added upon completion of the design and testing phases.*
+### Burn down chart
+<img width="370" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/65fe9886-2036-420d-9dc3-780edd393dfa">
+
 
