@@ -28,6 +28,8 @@ From a recent survey, we gathered the following insights which help us understan
 - "I use social media for over 5 hours daily, mostly at night. I'd definitely try an app that helps manage my time better, as long as it's affordable." – January 26, 2024, Late Night User
 - "Although I spend 1-3 hours on social media during the early mornings, I'm constantly looking for ways to cut down. An app that offers effective management tools would be a game-changer." – January 26, 2024, Early Morning User
 
+**Pie Charts of Responses**:
+
 <img width="761" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/546a50ad-3424-42c3-ac3f-5fcbd6809be0">
 
 <img width="761" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/b864c523-31ae-4a2b-a999-247a1960a12d">
