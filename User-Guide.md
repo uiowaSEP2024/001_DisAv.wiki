@@ -1,57 +1,61 @@
-# InfiniteFocus User Guide
+# DoomScrollingStopper User Guide
 
-## Introduction
+Welcome to DoomScrollingStopper, your solution to breaking the cycle of doomscrolling and regaining control over your digital habits. This user guide will walk you through the various features and functionalities of the DoomScrollingStopper project on GitHub.
 
-Welcome to InfiniteFocus, a revolutionary app designed to help you manage digital distractions and enhance productivity and mindfulness. Whether you're using our mobile app, web application, or Chrome extension, InfiniteFocus is your partner in maintaining focus and promoting healthy digital habits.
+## Table of Contents
+1. [Getting Started](#getting-started)
+2. [Account Creation](#account-creation)
+3. [Dashboard](#dashboard)
+4. [Tasks Page](#tasks-page)
+5. [Reading Page](#reading-page)
+6. [Rewards Page](#rewards-page)
 
-## Getting Started
+## Getting Started <a name="getting-started"></a>
+To begin using DoomScrollingStopper, you can either download the app or access the website. Follow the instructions below based on your preferred method:
 
-### Installation
+### App Download
+- Visit the [DoomScrollingStopper GitHub repository](https://github.com/yourusername/doomscrolling-stopper).
+- Navigate to the "Releases" section.
+- Download the latest release for your operating system (Windows, macOS, Linux, etc.).
+- Follow the installation instructions provided in the README file.
 
-#### Web Application
-1. Visit [infinitefocus.tech](https://infinitefocus.tech/) to create an account.
-2. Follow the on-screen instructions to complete your profile setup.
+### Website Access
+- Visit the [DoomScrollingStopper website](https://www.doomscrollingstopper.com).
+- Click on the "Sign Up" or "Create Account" button to begin the account creation process.
 
-#### Mobile Application
-1. Download the InfiniteFocus app from the App Store or Google Play.
-2. Open the app and sign up to create a new account.
+## Account Creation <a name="account-creation"></a>
+Upon accessing the app or website, you will be prompted to create an account. Follow these steps to create your account:
 
-#### Chrome Extension
-1. Add the InfiniteFocus extension from the Chrome Web Store.
-2. Once installed, click on the extension icon and log in with your InfiniteFocus account.
+1. Enter your email address and create a password.
+2. Choose your preferred frequency for redirection when doom scrolling (e.g., every 30 minutes, hourly, etc.).
+3. Complete any additional account setup steps as prompted.
 
-### Initial Configuration
-After logging in on any platform, you'll be prompted to configure your initial settings:
-- **Preferred Tasks**: Choose tasks you prefer for breaks (e.g., reading, exercises).
-- **Break Duration**: Set how long you can spend on blacklisted sites before a break is suggested.
+Once your account is created, you will gain access to the DoomScrollingStopper dashboard.
 
-## Using InfiniteFocus
+## Dashboard <a name="dashboard"></a>
+The dashboard serves as your control center for managing your doomscrolling habits. Here's what you can do from the dashboard:
 
-### Daily Use
-- **Web and Mobile App**: Navigate through the app to select tasks or adjust settings.
-- **Chrome Extension**: The extension monitors your browsing activity. If you spend too long on a blacklisted site, it will suggest a break or redirect you to a productive task.
+- **Blacklist Sites**: Add websites to your blacklist to prevent yourself from accessing them during designated periods.
+- **View Tasks**: Monitor your progress on tasks and access the tasks page for more details.
+- **Access Reading Page**: Navigate to the reading page to unfreeze your browsing when encountering frozen browsing.
 
-### Customizing Settings
-- **Activity Suggestions**: Customize which activities are suggested during breaks.
-- **Relaxation Mode**: Enable scenes like a calming fireplace to help you relax during breaks.
-- **Alert Frequency**: Adjust how often alerts for breaks are presented.
+## Tasks Page <a name="tasks-page"></a>
+When your browsing freezes due to doomscrolling, you'll be redirected to the tasks page. Here, you have the following options:
 
-### Managing Tasks
-- **Assign Tasks**: Based on your browsing habits, the app will suggest tasks if you've been on a blacklisted site for too long.
-- **Skip Breaks**: You can choose to skip a break if you feel it's unnecessary, as the system operates on an honor basis.
+- **Wait it Out**: Use the timer to wait until your browsing unfreezes naturally.
+- **Skip**: Choose to skip the waiting period and proceed with your tasks.
+- **Reading Page**: Click on the reading page link in the subnavbar to engage in activities to unfreeze your browsing.
 
-## FAQs
+## Reading Page <a name="reading-page"></a>
+The reading page offers activities to help you unfreeze your browsing and regain focus. Here's what you can do on the reading page:
 
-**Q: How do I add a website to the blacklist?**
-A: Go to the settings in the web application, and you'll find an option to add websites to the blacklist.
+- **Read Books**: Access a collection of books to engage with and distract yourself from doomscrolling.
+- **Other Distractions**: Explore other activities designed to break the doomscrolling cycle.
 
-**Q: Can I use the mobile app and Chrome extension simultaneously?**
-A: Yes, the mobile app and Chrome extension are designed to work seamlessly together, syncing your settings and tasks across devices.
+## Rewards Page <a name="rewards-page"></a>
+The rewards page allows you to track your progress and accomplishments. Here's what you can do on the rewards page:
 
-## Support
+- **View Accomplishments**: See what you've achieved in your tasks and how your browsing habits have improved.
+- **Set Goals**: Set new goals and milestones to continue your journey towards healthier digital habits.
 
-For any issues or further questions, please contact our support team at [support@infinitefocus.tech](mailto:support@infinitefocus.tech).
-
-## Conclusion
-
-Thank you for choosing InfiniteFocus. We hope our app makes your digital experience more productive and mindful. Enjoy your journey towards better digital habits!
+Congratulations on taking the first step towards breaking free from doomscrolling with DoomScrollingStopper! If you have any questions or encounter any issues, don't hesitate to reach out to our support team or consult the project's GitHub wiki for more information.
