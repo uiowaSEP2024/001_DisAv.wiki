@@ -28,6 +28,8 @@
 - **Streamlining Deployment Processes**: We aim to streamline our deployment processes to handle multiple platforms more efficiently.
 - **Enhanced Cross-Platform Testing**: Moving forward, we plan to implement more rigorous cross-platform testing protocols to ensure that all changes are seamlessly integrated and perform optimally across all user interfaces.
 
-### Images of New Features
-*Images to be added upon completion of the design and testing phases.*
+### Burn Down Chart
+
+<img width="800" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/683a0b6e-f413-4947-97d8-d75057d9c8fa">
+
 
