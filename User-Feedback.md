@@ -24,9 +24,22 @@ From a recent survey, we gathered the following insights which help us understan
 - **Device Usage**: There's a mix of usage across devices, with some users predominantly on mobile and others using laptops/desktops for social media access.
 - **Interest in Management Tools**: A strong interest exists in tools that manage doom-scrolling, with many users indicating a willingness to use such an app, especially if it proves useful and is priced reasonably.
 
-**Sample Responses**:
+**Responses**:
 - "I use social media for over 5 hours daily, mostly at night. I'd definitely try an app that helps manage my time better, as long as it's affordable." – January 26, 2024, Late Night User
 - "Although I spend 1-3 hours on social media during the early mornings, I'm constantly looking for ways to cut down. An app that offers effective management tools would be a game-changer." – January 26, 2024, Early Morning User
+
+<img width="761" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/546a50ad-3424-42c3-ac3f-5fcbd6809be0">
+
+<img width="761" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/b864c523-31ae-4a2b-a999-247a1960a12d">
+
+<img width="761" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/9d7dbc93-59bd-4caf-9110-2c7a7b1242bb">
+
+<img width="761" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/bb400345-f0cd-49f1-8624-41b5ba33abfb">
+
+<img width="761" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/d82f82d7-0046-413e-8829-fa3049b3c957">
+
+<img width="761" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/5a4160db-46ab-4547-aee1-ba7d58d00606">
+
 
 ## Areas for Improvement
 
