@@ -9,7 +9,7 @@ Welcome to InfiniteFocus, a revolutionary app designed to help you manage digita
 ### Installation
 
 #### Web Application
-1. Visit [InfiniteFocusWeb.com](#) to create an account.
+1. Visit [infinitefocus.tech](https://infinitefocus.tech/) to create an account.
 2. Follow the on-screen instructions to complete your profile setup.
 
 #### Mobile Application
@@ -43,14 +43,14 @@ After logging in on any platform, you'll be prompted to configure your initial s
 ## FAQs
 
 **Q: How do I add a website to the blacklist?**
-A: Go to the settings menu in the Chrome extension, and you'll find an option to add websites to the blacklist.
+A: Go to the settings in the web application, and you'll find an option to add websites to the blacklist.
 
 **Q: Can I use the mobile app and Chrome extension simultaneously?**
 A: Yes, the mobile app and Chrome extension are designed to work seamlessly together, syncing your settings and tasks across devices.
 
 ## Support
 
-For any issues or further questions, please contact our support team at [support@infinitefocus.com](mailto:support@infinitefocus.com).
+For any issues or further questions, please contact our support team at [support@infinitefocus.tech](mailto:support@infinitefocus.tech).
 
 ## Conclusion
 
