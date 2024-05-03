@@ -1,4 +1,60 @@
 <!Newer meetings to be put on top>
+## Meeting 05-01-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The meeting on May 1st, 2024, focused on deploying updates and addressing bug fixes across different platforms. Joslin led the deployment to Hostinger, while Ben and Adnane tackled bug fixes on the server and web, respectively.
+
+**Discussion Points**
+
+**Deployment to Hostinger**
+- Joslin discussed the steps taken to deploy the application to Hostinger, highlighting the configurations and settings optimized for better performance and security.
+
+**Server and Mobile Bug Fixes**
+- Ben shared updates regarding the server bug fixes implemented and detailed the steps taken to resolve mobile-specific issues, improving stability and user experience.
+
+**Web Bug Fixes**
+- Adnane outlined the web bug fixes made, emphasizing the improvements in functionality and user interface enhancements.
+
+**Action Items**
+- **Joslin Some**: Monitor the performance on Hostinger and make adjustments as needed.
+- **Ben DeSollar**: Continue refining server performance and mobile responsiveness.
+- **Adnane Ezouhri**: Further enhance web functionality and address any emerging issues.
+
+---
+
+## Meeting 04-24-2024
+
+**Attendees**
+- Joslin Some
+- Ben DeSollar
+- Adnane Ezouhri
+
+**Agenda**
+The meeting on April 24th, 2024, revolved around recent deployments and updates to the user interface and bug fixes. Ben led the deployment to Heroku and TestFlight, Joslin introduced a new UI, and Adnane handled various bug fixes.
+
+**Discussion Points**
+
+**Deployment to Heroku and TestFlight**
+- Ben detailed the process of deploying the latest software builds to Heroku and TestFlight, explaining the integration and testing phases that followed.
+
+**New User Interface Implementation**
+- Joslin presented the new user interface, outlining the design choices and user feedback that influenced the changes.
+
+**Bug Fixes**
+- Adnane reported on the bug fixes completed, specifying the challenges encountered and the solutions implemented to enhance stability and performance.
+
+**Action Items**
+- **Ben DeSollar**: Oversee further deployments and ensure integration smoothness.
+- **Joslin Some**: Gather user feedback on the new UI and plan necessary adjustments.
+- **Adnane Ezouhri**: Continue identifying and resolving bugs across the platforms.
+
+---
+
 ## Meeting 04-17-2024
 
 **Attendees**
