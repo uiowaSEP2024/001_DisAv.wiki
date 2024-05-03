@@ -24,6 +24,6 @@
 - **Continuous User Feedback Integration**: Moving forward, we aim to integrate continuous user feedback into our development process to refine and optimize our applications more effectively.
 
 ### Burn down chart
-<img width="370" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/65fe9886-2036-420d-9dc3-780edd393dfa">
+<img width="800" alt="image" src="https://github.com/uiowaSEP2024/001_DisAv/assets/71299314/65fe9886-2036-420d-9dc3-780edd393dfa">
 
 
