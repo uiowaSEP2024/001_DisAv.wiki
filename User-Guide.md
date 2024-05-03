@@ -18,9 +18,11 @@ To begin using Infinite Focous, you can either download the app or access the we
 ### Website Access
 - Visit the [Infinite Focous website](https://infinitefocus.tech/).
 - Click on the "Sign Up" or "Create Account" button to begin the account creation process.
+<img width="1430" alt="Screenshot 2024-05-02 at 11 53 22 PM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/a7708646-2d6d-4530-aa0e-81c63a9f00b2">
 
 ## Account Creation <a name="account-creation"></a>
 Upon accessing the app or website, you will be prompted to create an account. Follow these steps to create your account:
+<img width="1431" alt="Screenshot 2024-05-02 at 11 53 52 PM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/59468afd-4c06-41f1-b001-990e63669786">
 
 1. Enter your email address and create a password.
 2. Choose your preferred frequency for redirection when doom scrolling (e.g., every 30 minutes, hourly, etc.).
@@ -30,6 +32,7 @@ Once your account is created, you will gain access to the Infinite Focous dashbo
 
 ## Dashboard <a name="dashboard"></a>
 The dashboard serves as your control center for managing your doomscrolling habits. Here's what you can do from the dashboard:
+<img width="1388" alt="Screenshot 2024-05-02 at 11 55 10 PM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/3bdd99a2-256d-44f9-a934-ffdaf2f2a968">
 
 - **Blacklist Sites**: Add websites to your blacklist to prevent yourself from accessing them during designated periods.
 - **View Tasks**: Monitor your progress on tasks and access the tasks page for more details.
@@ -44,12 +47,14 @@ When your browsing freezes due to doomscrolling, you'll be redirected to the tas
 
 ## Reading Page <a name="reading-page"></a>
 The reading page offers activities to help you unfreeze your browsing and regain focus. Here's what you can do on the reading page:
+<img width="1440" alt="Screenshot 2024-05-02 at 11 55 58 PM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/8b070229-0b2a-4e13-8cc6-8e510e5a5812">
 
 - **Read Books**: Access a collection of books to engage with and distract yourself from doomscrolling.
 - **Other Distractions**: Explore other activities designed to break the doomscrolling cycle.
 
 ## Rewards Page <a name="rewards-page"></a>
 The rewards page allows you to track your progress and accomplishments. Here's what you can do on the rewards page:
+<img width="1359" alt="Screenshot 2024-05-02 at 11 56 36 PM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/1052b34e-54e5-49d8-a10a-8a00786c06eb">
 
 - **View Accomplishments**: See what you've achieved in your tasks and how your browsing habits have improved.
 - **Set Goals**: Set new goals and milestones to continue your journey towards healthier digital habits.
