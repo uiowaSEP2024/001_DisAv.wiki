@@ -40,6 +40,7 @@ The dashboard serves as your control center for managing your doomscrolling habi
 
 ## Tasks Page <a name="tasks-page"></a>
 When your browsing freezes due to doomscrolling, you'll be redirected to the tasks page. Here, you have the following options:
+<img width="1429" alt="Screenshot 2024-05-02 at 11 58 52 PM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/5716e600-d384-4b3e-9bfa-57001f792fef">
 
 - **Wait it Out**: Use the timer to wait until your browsing unfreezes naturally.
 - **Skip**: Choose to skip the waiting period and proceed with your tasks.
@@ -61,6 +62,7 @@ The rewards page allows you to track your progress and accomplishments. Here's w
 
 ## Web Extension <a name="web-extension"></a>
 Infinite Focous also offers a web extension to enhance your browsing experience and help you combat doomscrolling. Here's how to use the web extension:
+<img width="493" alt="Screenshot 2024-05-02 at 11 58 32 PM" src="https://github.com/uiowaSEP2024/001_DisAv/assets/56485548/73220c29-1bd4-4f4c-8cbc-544dc03852c1">
 
 - **Installation**: Install the web extension compatible with your browser from the [Infinite Focous GitHub repository](https://github.com/yourusername/doomscrolling-stopper).
 - **Data Usage**: The extension will view your browser search data locally on your device; no data is stored or transmitted to external servers.
