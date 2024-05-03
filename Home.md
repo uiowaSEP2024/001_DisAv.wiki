@@ -28,6 +28,10 @@ InfinteFocus serves as a proactive solution to the challenges posed by doomscrol
 
 We believe in the transformative power of mindful internet usage. By using InfinteFocus, you are not just enhancing your productivity – you are actively contributing to a healthier digital landscape.
 
+## User Feedback
+
+Found here: (https://github.com/uiowaSEP2024/001_DisAv/wiki/User-Guide)[https://github.com/uiowaSEP2024/001_DisAv/wiki/User-Guide]
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
