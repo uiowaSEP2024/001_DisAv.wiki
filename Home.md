@@ -30,7 +30,7 @@ We believe in the transformative power of mindful internet usage. By using Infin
 
 ## User Feedback
 
-Found here: [https://github.com/uiowaSEP2024/001_DisAv/wiki/User-Guide](https://github.com/uiowaSEP2024/001_DisAv/wiki/User-Guide)
+Found here: [User-Guide](https://github.com/uiowaSEP2024/001_DisAv/wiki/User-Guide)
 
 ## License
 
