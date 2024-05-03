@@ -15,14 +15,8 @@ Welcome to Infinite Focous, your solution to breaking the cycle of doomscrolling
 ## Getting Started <a name="getting-started"></a>
 To begin using Infinite Focous, you can either download the app or access the website. Follow the instructions below based on your preferred method:
 
-### App Download
-- Visit the [Infinite Focous GitHub repository](https://github.com/yourusername/doomscrolling-stopper).
-- Navigate to the "Releases" section.
-- Download the latest release for your operating system (Windows, macOS, Linux, etc.).
-- Follow the installation instructions provided in the README file.
-
 ### Website Access
-- Visit the [Infinite Focous website](https://www.doomscrollingstopper.com).
+- Visit the [Infinite Focous website](https://infinitefocus.tech/).
 - Click on the "Sign Up" or "Create Account" button to begin the account creation process.
 
 ## Account Creation <a name="account-creation"></a>
